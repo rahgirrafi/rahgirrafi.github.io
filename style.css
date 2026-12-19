@@ -102,3 +102,9 @@ button{font:inherit;color:inherit;cursor:pointer}
   .hero .actions{gap:.5rem}
 }
 @media (max-width:56rem){.hero .pause{margin-top:1rem}}
+/* Keep the four contact links on one line. */
+.actions{column-gap:.9rem}
+@media (min-width:56.01rem){
+  .hero .actions{width:max-content;max-width:none}
+  .hero .actions a.button,.hero .actions a:not(.button){padding-inline:.95rem}
+}
